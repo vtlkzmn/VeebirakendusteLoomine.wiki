@@ -8,7 +8,7 @@
 ![Elamu](http://i.imgur.com/Qam6Nm3.png)
 
 **Elamu vaade logged in:**
-![Elamu](http://i.imgur.com/wiTeueJ.png)
+![Elamu](http://i.imgur.com/FPc2T5c.png)
 
 
 Juurde on veel vaja teha **login** vaade, ja elamu/korteri **postitamise** vaade. Kommentaariumiks plaanime kasutada Disqusi APIt. 
