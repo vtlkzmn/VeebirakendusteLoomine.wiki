@@ -11,4 +11,4 @@
 ![Elamu](http://i.imgur.com/FPc2T5c.png)
 
 
-Juurde on veel vaja teha **login** vaade, ja elamu/korteri **postitamise** vaade. Kommentaariumiks plaanime kasutada Disqusi APIt. 
+Kommentaariumiks plaanime kasutada Disqusi APIt. 
