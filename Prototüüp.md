@@ -9,3 +9,6 @@
 
 **Elamu vaade logged in:**
 ![Elamu](http://i.imgur.com/wiTeueJ.png)
+
+
+Juurde on veel vaja teha **login** vaade, ja elamu/korteri **postitamise** vaade. Kommentaariumiks plaanime kasutada Disqusi APIt. 
