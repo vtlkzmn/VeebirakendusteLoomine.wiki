@@ -1,3 +1,8 @@
-Siia tuleb prototüüp 
-
+**Pealeht**:
 ![index.html](http://i.imgur.com/mVEIijw.png)
+
+**Maakonna vaade:**
+![Maakond](http://i.imgur.com/GIYeyiN.png)
+
+**Elamu vaade:**
+![Elamu](http://i.imgur.com/Qam6Nm3.png)
