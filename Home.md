@@ -2,15 +2,16 @@ Welcome to the VeebirakendusteLoomine wiki!
 
 1. etapp (14.02)
 
--Luua viki
+* Luua viki
 
--Panna püsti repo
+* Panna püsti repo
 
 2. etapp (06.03)
--Veebilehe peamine kujundus
 
--Andmebaasi püstipanek
+* Veebilehe peamine kujundus
 
--Projektiplaan
+* Andmebaasi püstipanek
 
--Rakenduse ülesseadmine testkeskkonda
+* Projektiplaan
+
+* Rakenduse ülesseadmine testkeskkonda
