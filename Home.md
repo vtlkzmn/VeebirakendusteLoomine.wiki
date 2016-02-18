@@ -9,9 +9,7 @@ Welcome to the VeebirakendusteLoomine wiki!
 
 # 2. etapp (06.03)
 
-   * Andmete salvestamine andmebaasi (1p)
-
-   * Andmebaasi andmete esitamine (sh. JOIN lause) (1p)
+   * Andmete salvestamine andmebaasi, andmete esitamine (sh. JOIN lause) ning agregeeritud andmete esitamine (3p)
 
    * Projektiplaan (6p)
 
