@@ -1,6 +1,6 @@
 Welcome to the VeebirakendusteLoomine wiki!
 
-# 1. etapp (14.02) 
+# 1. etapp (14.02) ✔
 
    * Prototüüp (3p)
 
