@@ -2,17 +2,38 @@ Welcome to the VeebirakendusteLoomine wiki!
 
 1. etapp (14.02)
 
-   * Luua viki
+   * Prototüüp (3p)
 
-   * Panna püsti repo
+   * Rakenduse koodirepositooriumi üles seadmine (1p)
 
 
 2. etapp (06.03)
 
-   * Veebilehe peamine kujundus
+   * Andmete salvestamine andmebaasi (1p)
 
-   * Andmebaasi püstipanek
+   * Andmebaasi andmete esitamine (sh. JOIN lause)
 
-   * Projektiplaan
+   * Projektiplaan (6p)
 
-   * Rakenduse ülesseadmine testkeskkonda
+   * Rakenduse ülesseadmine testkeskkonda (6p)
+
+   * Interaktiivne ehk rakendusesisene abiinfo (1p)
+
+   * Leheosade hilisem laadimine (1p)
+
+
+3. etapp (27.03)
+
+4. etapp (10.04)
+
+5. etapp (24.04)
+
+6. etapp (08.05)
+
+   * Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?)
+
+   * Automaattestid
+
+   * Jõudlustestid
+    
+7. etapp (22.05)
