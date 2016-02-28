@@ -17,16 +17,16 @@ Põhiline kommunikatsioon toimub Skypes. Olulisemate küsimuste korral saame Liv
 
 ## 2. etapp (06.03)
 
-   * Andmete salvestamine andmebaasi, andmete esitamine (sh. JOIN lause) ning agregeeritud andmete esitamine (3p)
-
-   * Projektiplaan (6p)
-
-   * Rakenduse ülesseadmine testkeskkonda (6p)
-
-   * Interaktiivne ehk rakendusesisene abiinfo (1p)
-
-   * Leheosade hilisem laadimine (1p)
-
+Tegevus | Punkte
+--------|-------
+Projektiplaan | 6p
+Rakenduse ülesseseadmine testkekskond | 6p
+Andmete salvestamine andmebaasi | 1p
+Andmebaasi andmete esitamine | 1p
+Agregreeritud andmete esitamine | 1p
+Leheosade hilisem laadimine | 1p
+Interaktiivne ehk rakendusesisene abiinfo | 1p
+**Kokku** | 17p
 
 ## 3. etapp (27.03)
 
