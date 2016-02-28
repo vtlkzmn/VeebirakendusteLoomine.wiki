@@ -4,7 +4,7 @@ Welcome to the VeebirakendusteLoomine wiki!
 
 PHP, JavaScript, Postgresql, CSS, HTML, Bootstrap
 
-## Meeskonna ja rollida kirjeldus
+## Meeskonna ja rollide kirjeldus
 
 Põhiline kommunikatsioon toimub Skypes. Olulisemate küsimuste korral saame Lives kokku. Meeskonna liikmed on kõik võimekad ja töökad, seega jaotame ülesandeid võrdselt.
 
