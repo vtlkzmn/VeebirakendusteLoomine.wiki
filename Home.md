@@ -22,12 +22,12 @@ Tegevus | Punkte | isDone
 --------|------- |------
 Projektiplaan | 6p | 
 Rakenduse ülesseseadmine testkeskkonda | 6p | ✔
+Veebilehel sisu esitamine kaardil | 3p | 
 Andmete salvestamine andmebaasi | 1p | ✔
 Andmebaasi andmete esitamine | 1p | ✔
 Agregreeritud andmete esitamine | 1p | 
 Leheosade hilisem laadimine | 1p | 
 Interaktiivne ehk rakendusesisene abiinfo | 1p |
-Veebilehel sisu esitamine kaardil | 3p | 
 Jooksvad ülesanded.... Peab mõtlema. | 10000 | 
 **Kokku** | 20p | 
 
