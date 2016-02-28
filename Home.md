@@ -10,9 +10,9 @@ Põhiline kommunikatsioon toimub Skypes. Olulisemate küsimuste korral saame Liv
 
 ## 1. etapp (14.02) ✔
 
-   * ✔ Prototüüp (3p)
+   ✔ Prototüüp (3p)
 
-   * ✔ Rakenduse koodirepositooriumi üles seadmine (1p)
+   ✔ Rakenduse koodirepositooriumi üles seadmine (1p)
 
 
 ## 2. etapp (06.03)
