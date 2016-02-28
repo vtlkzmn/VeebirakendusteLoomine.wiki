@@ -38,10 +38,10 @@ Jooksvad ülesanded.... Peab mõtlema. | 10000 |
 
 ## 6. etapp (08.05)
 
-   * Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?) (6p)
-
-   * Automaattestid (6p)
-
-   * Jõudlustestid (6p) 
+Tegevus | Punkte | isDone
+--------|------- |------
+Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?) | 6p | 
+Automaattestid | 6p | 
+Jõudlustestid | 6p | 
     
 ## 7. etapp (22.05)
