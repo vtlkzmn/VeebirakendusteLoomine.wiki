@@ -17,9 +17,9 @@ Põhiline kommunikatsioon toimub Skypes. Olulisemate küsimuste korral saame Liv
 
 ## 2. etapp (06.03)
 
-Tegevus | Punkte
---------|-------
-Projektiplaan | 6p
+Tegevus | Punkte | isDone
+--------|------- |------
+Projektiplaan | 6p 
 Rakenduse ülesseseadmine testkekskond | 6p
 Andmete salvestamine andmebaasi | 1p
 Andmebaasi andmete esitamine | 1p
