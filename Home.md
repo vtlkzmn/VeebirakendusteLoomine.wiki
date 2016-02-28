@@ -19,15 +19,15 @@ Põhiline kommunikatsioon toimub Skypes. Olulisemate küsimuste korral saame Liv
 
 Tegevus | Punkte | isDone
 --------|------- |------
-Projektiplaan | 6p 
-Rakenduse ülesseseadmine testkekskond | 6p
-Andmete salvestamine andmebaasi | 1p
-Andmebaasi andmete esitamine | 1p
-Agregreeritud andmete esitamine | 1p
-Leheosade hilisem laadimine | 1p
-Interaktiivne ehk rakendusesisene abiinfo | 1p
-Jooksvad ülesanded.... Peab mõtlema. | 10000
-**Kokku** | 17p
+Projektiplaan | 6p | 
+Rakenduse ülesseseadmine testkeskkonda | 6p | ✔
+Andmete salvestamine andmebaasi | 1p | ✔
+Andmebaasi andmete esitamine | 1p | ✔
+Agregreeritud andmete esitamine | 1p | 
+Leheosade hilisem laadimine | 1p | 
+Interaktiivne ehk rakendusesisene abiinfo | 1p | 
+Jooksvad ülesanded.... Peab mõtlema. | 10000 | 
+**Kokku** | 17p | 
 
 ## 3. etapp (27.03)
 
