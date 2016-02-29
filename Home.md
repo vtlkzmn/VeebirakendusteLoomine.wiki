@@ -64,8 +64,7 @@ Autentimine (ID-kaart) | 6p
 
 ## 5. etapp (24.04)
 
-Tegevus | Punkte | isDone
---------|------- |------
+Varu.
 
 ## 6. etapp (08.05)
 
