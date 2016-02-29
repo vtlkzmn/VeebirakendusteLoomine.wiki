@@ -26,6 +26,7 @@ Andmebaasi andmete esitamine | 1p | ✔
 Agregreeritud andmete esitamine | 1p | 
 Leheosade hilisem laadimine | 1p | 
 Interaktiivne ehk rakendusesisene abiinfo | 1p |
+**Kokku** | 20p | 
 
 Jooksvad ülesanded | Punkte | isDone
 -------|--------|--------
