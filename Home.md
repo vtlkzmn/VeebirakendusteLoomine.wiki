@@ -31,6 +31,7 @@ Aknasuuruste tugi | 1p
 Veebilehitsejate tugi | 1p
 CSS/HTML kehtivus | 4p
 Kujundus, sisu, loogika eraldatud | 2p
+WCAG validaator | 2p
 **Kokku** | 20p | 
 
 ## 3. etapp (27.03)
