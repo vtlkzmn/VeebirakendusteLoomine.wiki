@@ -26,7 +26,9 @@ Andmebaasi andmete esitamine | 1p | ✔
 Agregreeritud andmete esitamine | 1p | 
 Leheosade hilisem laadimine | 1p | 
 Interaktiivne ehk rakendusesisene abiinfo | 1p |
-**Kokku** | 20p | 
+Javascript-ga lehel muudatuste tegemine | 1p
+Veebilehe sisu esitamine kaardil | 3p
+**Kokku** | ?p | 
 
 Jooksvad ülesanded | Punkte | isDone
 -------|--------|--------
@@ -42,12 +44,23 @@ WCAG validaator | 2p
 
 Tegevus | Punkte | isDone
 --------|------- |------
-
+AJAX viiet | 1p | 
+CDN failide test | 1p
+Andmete surumine | 3p
+AJAX kasutamine | 3p
 
 ## 4. etapp (10.04)
 
 Tegevus | Punkte | isDone
 --------|------- |------
+Meldimine | 1p
+Pangalingi kasutamine | 3p
+Autentimine | 3p
+Võrguühenduseta funktsionaalsuse kasutamine |3p
+XML-põhiste keelte kooskasutu | 3p
+mitmekeelne kasutajaliides | 3p
+Autoriseerimine | 3p
+Autentimine (ID-kaart) | 6p
 
 ## 5. etapp (24.04)
 
