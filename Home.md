@@ -31,9 +31,19 @@ Jooksvad ülesanded.... Peab mõtlema. | 10000 |
 
 ## 3. etapp (27.03)
 
+Tegevus | Punkte | isDone
+--------|------- |------
+
+
 ## 4. etapp (10.04)
 
+Tegevus | Punkte | isDone
+--------|------- |------
+
 ## 5. etapp (24.04)
+
+Tegevus | Punkte | isDone
+--------|------- |------
 
 ## 6. etapp (08.05)
 
@@ -44,3 +54,7 @@ Automaattestid | 6p |
 Jõudlustestid | 6p | 
     
 ## 7. etapp (22.05)
+
+Tegevus | Punkte | isDone
+--------|------- |------
+
