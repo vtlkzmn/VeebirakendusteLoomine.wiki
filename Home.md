@@ -76,6 +76,5 @@ Jõudlustestid | 6p |
     
 ## 7. etapp (22.05)
 
-Tegevus | Punkte | isDone
---------|------- |------
+Varu
 
