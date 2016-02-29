@@ -1,6 +1,7 @@
 ## Tehnoloogiad ja kodeerimiskeeled
 
-PHP, JavaScript, Postgresql, CSS, HTML, Bootstrap
+Põhiraamistiku jaoks Laravel
+Kõige muu jaoks PHP, JavaScript, Postgresql, CSS, HTML, Bootstrap
 
 ## Meeskonna ja rollide kirjeldus
 
