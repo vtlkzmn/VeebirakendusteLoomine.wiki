@@ -49,6 +49,17 @@ CDN failide test | 1p
 Andmete surumine | 3p
 AJAX kasutamine | 3p
 
+Jooksvad ülesanded | Punkte | isDone
+-------|--------|--------
+Heade praktikate järgmine | 3p | 
+Aknasuuruste tugi | 1p
+Veebilehitsejate tugi | 1p
+CSS/HTML kehtivus | 4p
+Kujundus, sisu, loogika eraldatud | 2p
+WCAG validaator | 2p
+**Kokku** | 13p | 
+
+
 ## 4. etapp (10.04)
 
 Tegevus | Punkte | isDone
@@ -62,9 +73,31 @@ mitmekeelne kasutajaliides | 3p
 Autoriseerimine | 3p
 Autentimine (ID-kaart) | 6p
 
+Jooksvad ülesanded | Punkte | isDone
+-------|--------|--------
+Heade praktikate järgmine | 3p | 
+Aknasuuruste tugi | 1p
+Veebilehitsejate tugi | 1p
+CSS/HTML kehtivus | 4p
+Kujundus, sisu, loogika eraldatud | 2p
+WCAG validaator | 2p
+**Kokku** | 13p | 
+
+
 ## 5. etapp (24.04)
 
 Varu.
+
+Jooksvad ülesanded | Punkte | isDone
+-------|--------|--------
+Heade praktikate järgmine | 3p | 
+Aknasuuruste tugi | 1p
+Veebilehitsejate tugi | 1p
+CSS/HTML kehtivus | 4p
+Kujundus, sisu, loogika eraldatud | 2p
+WCAG validaator | 2p
+**Kokku** | 13p | 
+
 
 ## 6. etapp (08.05)
 
@@ -73,8 +106,30 @@ Tegevus | Punkte | isDone
 Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?) | 6p | 
 Automaattestid | 6p | 
 Jõudlustestid | 6p | 
+
+Jooksvad ülesanded | Punkte | isDone
+-------|--------|--------
+Heade praktikate järgmine | 3p | 
+Aknasuuruste tugi | 1p
+Veebilehitsejate tugi | 1p
+CSS/HTML kehtivus | 4p
+Kujundus, sisu, loogika eraldatud | 2p
+WCAG validaator | 2p
+**Kokku** | 13p | 
+
     
 ## 7. etapp (22.05)
 
 Varu
+
+Jooksvad ülesanded | Punkte | isDone
+-------|--------|--------
+Heade praktikate järgmine | 3p | 
+Aknasuuruste tugi | 1p
+Veebilehitsejate tugi | 1p
+CSS/HTML kehtivus | 4p
+Kujundus, sisu, loogika eraldatud | 2p
+WCAG validaator | 2p
+**Kokku** | 13p | 
+
 
