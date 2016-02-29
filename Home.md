@@ -1,5 +1,3 @@
-Welcome to the VeebirakendusteLoomine wiki!
-
 ## Tehnoloogiad ja kodeerimiskeeled
 
 PHP, JavaScript, Postgresql, CSS, HTML, Bootstrap
