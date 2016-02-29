@@ -28,6 +28,7 @@ Leheosade hilisem laadimine | 1p |
 Interaktiivne ehk rakendusesisene abiinfo | 1p |
 Heade praktikate järgmine | 3p | 
 Aknasuuruste tugi | 1p
+Veebilehitsejate tugi | 1p
 **Kokku** | 20p | 
 
 ## 3. etapp (27.03)
