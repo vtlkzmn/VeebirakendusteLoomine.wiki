@@ -26,7 +26,7 @@ Andmebaasi andmete esitamine | 1p | ✔
 Agregreeritud andmete esitamine | 1p | 
 Leheosade hilisem laadimine | 1p | 
 Interaktiivne ehk rakendusesisene abiinfo | 1p |
-Jooksvad ülesanded.... Peab mõtlema. | 10000 | 
+Heade praktikate järgmine | 3p | 
 **Kokku** | 20p | 
 
 ## 3. etapp (27.03)
