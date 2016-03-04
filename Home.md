@@ -26,10 +26,10 @@ Veebilehel sisu esitamine kaardil | 3p | ✔
 Andmete salvestamine andmebaasi | 1p | ✔
 Andmebaasi andmete esitamine | 1p | ✔
 Javascript-ga lehel muudatuste tegemine | 1p | ✔
-Agregreeritud andmete esitamine | 1p | x
-Leheosade hilisem laadimine | 1p | x
-Interaktiivne ehk rakendusesisene abiinfo | 1p | x
-**Kokku** | 21p | 
+Agregreeritud andmete esitamine | 1p | 
+Leheosade hilisem laadimine | 1p | 
+Interaktiivne ehk rakendusesisene abiinfo | 1p | 
+**Kokku** | 21p | 18p
 
 Jooksvad ülesanded | Punkte | isDone
 -------|--------|--------
