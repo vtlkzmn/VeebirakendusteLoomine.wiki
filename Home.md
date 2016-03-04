@@ -20,17 +20,16 @@ Rakenduse koodirepositooriumi üles seadmine | 1p | ✔
 
 Tegevus | Punkte | isDone
 --------|------- |------
-Projektiplaan | 6p | 
+Projektiplaan | 6p | ✔
 Rakenduse ülesseseadmine testkeskkonda | 6p | ✔
-Veebilehel sisu esitamine kaardil | 3p | 
+Veebilehel sisu esitamine kaardil | 3p | ✔
 Andmete salvestamine andmebaasi | 1p | ✔
 Andmebaasi andmete esitamine | 1p | ✔
-Agregreeritud andmete esitamine | 1p | 
-Leheosade hilisem laadimine | 1p | 
-Interaktiivne ehk rakendusesisene abiinfo | 1p |
-Javascript-ga lehel muudatuste tegemine | 1p
-Veebilehe sisu esitamine kaardil | 3p | ✔
-**Kokku** | ?p | 
+Javascript-ga lehel muudatuste tegemine | 1p | ✔
+Agregreeritud andmete esitamine | 1p | x
+Leheosade hilisem laadimine | 1p | x
+Interaktiivne ehk rakendusesisene abiinfo | 1p | x
+**Kokku** | 21p | 
 
 Jooksvad ülesanded | Punkte | isDone
 -------|--------|--------
@@ -133,5 +132,4 @@ CSS/HTML kehtivus | 4p
 Kujundus, sisu, loogika eraldatud | 2p
 WCAG validaator | 2p
 **Kokku** | 13p | 
-
 
