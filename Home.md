@@ -29,7 +29,7 @@ Agregreeritud andmete esitamine | 1p |
 Leheosade hilisem laadimine | 1p | 
 Interaktiivne ehk rakendusesisene abiinfo | 1p |
 Javascript-ga lehel muudatuste tegemine | 1p
-Veebilehe sisu esitamine kaardil | 3p
+Veebilehe sisu esitamine kaardil | 3p | ✔
 **Kokku** | ?p | 
 
 Jooksvad ülesanded | Punkte | isDone
