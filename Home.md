@@ -8,6 +8,19 @@ Kõige muu jaoks PHP, JavaScript, Postgresql, CSS, HTML, Bootstrap
 
 Põhiline kommunikatsioon toimub Skypes. Olulisemate küsimuste korral saame Lives kokku. Meeskonna liikmed on kõik võimekad ja töökad, seega jaotame ülesandeid võrdselt.
 
+## 2. etapp - 7.etapp
+
+Jooksvad ülesanded | Punkte | isDone
+-------|--------|--------
+Heade praktikate järgmine | 3p | 
+Aknasuuruste tugi | 1p
+Veebilehitsejate tugi | 1p
+CSS/HTML kehtivus | 4p
+Kujundus, sisu, loogika eraldatud | 2p
+WCAG validaator | 2p
+**Kokku** | 13p | 
+
+
 ## 1. etapp (14.02) ✔
 
 Tegevus | Punkte | isDone
@@ -31,16 +44,6 @@ Leheosade hilisem laadimine | 1p |
 Interaktiivne ehk rakendusesisene abiinfo | 1p | 
 **Kokku** | 21p | 18p
 
-Jooksvad ülesanded | Punkte | isDone
--------|--------|--------
-Heade praktikate järgmine | 3p | 
-Aknasuuruste tugi | 1p
-Veebilehitsejate tugi | 1p
-CSS/HTML kehtivus | 4p
-Kujundus, sisu, loogika eraldatud | 2p
-WCAG validaator | 2p
-**Kokku** | 13p | 
-
 ## 3. etapp (27.03)
 
 Tegevus | Punkte | isDone
@@ -49,17 +52,6 @@ AJAX viiet | 1p |
 CDN failide test | 1p
 Andmete surumine | 3p
 AJAX kasutamine | 3p
-
-Jooksvad ülesanded | Punkte | isDone
--------|--------|--------
-Heade praktikate järgmine | 3p | 
-Aknasuuruste tugi | 1p
-Veebilehitsejate tugi | 1p
-CSS/HTML kehtivus | 4p
-Kujundus, sisu, loogika eraldatud | 2p
-WCAG validaator | 2p
-**Kokku** | 13p | 
-
 
 ## 4. etapp (10.04)
 
@@ -74,31 +66,9 @@ mitmekeelne kasutajaliides | 3p
 Autoriseerimine | 3p
 Autentimine (ID-kaart) | 6p
 
-Jooksvad ülesanded | Punkte | isDone
--------|--------|--------
-Heade praktikate järgmine | 3p | 
-Aknasuuruste tugi | 1p
-Veebilehitsejate tugi | 1p
-CSS/HTML kehtivus | 4p
-Kujundus, sisu, loogika eraldatud | 2p
-WCAG validaator | 2p
-**Kokku** | 13p | 
-
-
 ## 5. etapp (24.04)
 
 Varu.
-
-Jooksvad ülesanded | Punkte | isDone
--------|--------|--------
-Heade praktikate järgmine | 3p | 
-Aknasuuruste tugi | 1p
-Veebilehitsejate tugi | 1p
-CSS/HTML kehtivus | 4p
-Kujundus, sisu, loogika eraldatud | 2p
-WCAG validaator | 2p
-**Kokku** | 13p | 
-
 
 ## 6. etapp (08.05)
 
@@ -108,28 +78,7 @@ Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache p
 Automaattestid | 6p | 
 Jõudlustestid | 6p | 
 
-Jooksvad ülesanded | Punkte | isDone
--------|--------|--------
-Heade praktikate järgmine | 3p | 
-Aknasuuruste tugi | 1p
-Veebilehitsejate tugi | 1p
-CSS/HTML kehtivus | 4p
-Kujundus, sisu, loogika eraldatud | 2p
-WCAG validaator | 2p
-**Kokku** | 13p | 
-
     
 ## 7. etapp (22.05)
 
 Varu
-
-Jooksvad ülesanded | Punkte | isDone
--------|--------|--------
-Heade praktikate järgmine | 3p | 
-Aknasuuruste tugi | 1p
-Veebilehitsejate tugi | 1p
-CSS/HTML kehtivus | 4p
-Kujundus, sisu, loogika eraldatud | 2p
-WCAG validaator | 2p
-**Kokku** | 13p | 
-
