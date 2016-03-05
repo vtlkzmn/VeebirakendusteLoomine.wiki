@@ -27,7 +27,7 @@ Tegevus | Punkte | isDone
 --------|------- |------
 Prototüüp | 3p | ✔
 Rakenduse koodirepositooriumi üles seadmine | 1p | ✔
-
+**Kokku** | 4p | 
 
 ## 2. etapp (06.03)
 
