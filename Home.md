@@ -18,7 +18,7 @@ Veebilehitsejate tugi | 1p
 CSS/HTML kehtivus | 4p
 Kujundus, sisu, loogika eraldatud | 2p
 WCAG validaator | 2p
-**Kokku ** | 13p | 
+**Kokku** | 13p | 
 
 
 ## 1. etapp (14.02) ✔
