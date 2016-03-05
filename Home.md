@@ -10,7 +10,7 @@ Põhiline kommunikatsioon toimub Skypes. Olulisemate küsimuste korral saame Liv
 
 ## 2. etapp - 7.etapp
 
-Jooksvad ülesanded | Punkte iga kord | 2.etapp | 3.etapp | 4... | 5... |6... |7...
+Jooksvad ülesanded | Punkte iga kord | 2.etapp | 3.etapp | 4. | 5. |6. |7.
 -------|--------|--------|------------|---------|----------|----------|----------|------
 Heade praktikate järgmine | 3p | 
 Aknasuuruste tugi | 1p
