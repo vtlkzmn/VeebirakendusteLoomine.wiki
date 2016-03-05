@@ -41,8 +41,8 @@ Andmebaasi andmete esitamine | 1p | ✔
 Javascript-ga lehel muudatuste tegemine | 1p | ✔
 Agregreeritud andmete esitamine | 1p | 
 Leheosade hilisem laadimine | 1p | 
-Interaktiivne ehk rakendusesisene abiinfo | 1p | 
-**Kokku** | 21p | 18p
+Interaktiivne ehk rakendusesisene abiinfo | 1p | ✔
+**Kokku** | 21p | 19p
 
 ## 3. etapp (27.03)
 
