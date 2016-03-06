@@ -21,7 +21,7 @@ WCAG validaator | 2p
 **Kokku** | 13p (78p) | 
 
 
-## 1. etapp (14.02) ✔
+## 1. etapp (14.02) ✔ 4p
 
 Tegevus | Punkte | isDone
 --------|------- |------
@@ -29,7 +29,7 @@ Prototüüp | 3p | ✔
 Rakenduse koodirepositooriumi üles seadmine | 1p | ✔
 **Kokku** | 4p | 
 
-## 2. etapp (06.03)
+## 2. etapp (06.03) 21p
 
 Tegevus | Punkte | isDone
 --------|------- |------
@@ -44,7 +44,7 @@ Leheosade hilisem laadimine | 1p |
 Interaktiivne ehk rakendusesisene abiinfo | 1p | ✔
 **Kokku** | 21p | 19p
 
-## 3. etapp (27.03)
+## 3. etapp (27.03) 8p
 
 Tegevus | Punkte | isDone
 --------|------- |------
@@ -53,7 +53,7 @@ CDN failide test | 1p
 Andmete surumine | 3p
 AJAX kasutamine | 3p
 
-## 4. etapp (10.04)
+## 4. etapp (10.04) 25p
 
 Tegevus | Punkte | isDone
 --------|------- |------
@@ -70,7 +70,7 @@ Autentimine (ID-kaart) | 6p
 
 Varu.
 
-## 6. etapp (08.05)
+## 6. etapp (08.05) 18p
 
 Tegevus | Punkte | isDone
 --------|------- |------
