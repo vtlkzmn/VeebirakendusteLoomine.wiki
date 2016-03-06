@@ -41,10 +41,9 @@ Veebilehel sisu esitamine kaardil | 3p | ✔
 Andmete salvestamine andmebaasi | 1p | ✔
 Andmebaasi andmete esitamine | 1p | ✔
 Javascript-ga lehel muudatuste tegemine | 1p | ✔
-Agregreeritud andmete esitamine | 1p | 
-Leheosade hilisem laadimine | 1p | 
+Agregreeritud andmete esitamine | 1p | ✔
 Interaktiivne ehk rakendusesisene abiinfo | 1p | ✔
-**Kokku** | 21p | 19p
+**Kokku** | 20p | 20p
 
 ## 3. etapp (27.03) 
 
@@ -54,7 +53,8 @@ AJAX viiet | 1p |
 CDN failide test | 1p
 Andmete surumine | 3p
 AJAX kasutamine | 3p
-**Kokku** | 8p |
+Leheosade hilisem laadimine | 1p | 
+**Kokku** | 9p |
  
 ## 4. etapp (10.04)
 
