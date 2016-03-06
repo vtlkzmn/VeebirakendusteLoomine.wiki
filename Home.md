@@ -23,7 +23,7 @@ WCAG validaator | 2p
 **Kokku** | 13p (78p) | 
 
 
-## 1. etapp (14.02) ✔ 4p
+## 1. etapp (14.02) ✔ 
 
 Tegevus | Punkte | isDone
 --------|------- |------
@@ -31,7 +31,7 @@ Prototüüp | 3p | ✔
 Rakenduse koodirepositooriumi üles seadmine | 1p | ✔
 **Kokku** | 4p | 
 
-## 2. etapp (06.03) 21p
+## 2. etapp (06.03) 
 
 Tegevus | Punkte | isDone
 --------|------- |------
@@ -46,7 +46,7 @@ Leheosade hilisem laadimine | 1p |
 Interaktiivne ehk rakendusesisene abiinfo | 1p | ✔
 **Kokku** | 21p | 19p
 
-## 3. etapp (27.03) 8p
+## 3. etapp (27.03) 
 
 Tegevus | Punkte | isDone
 --------|------- |------
@@ -54,8 +54,9 @@ AJAX viiet | 1p |
 CDN failide test | 1p
 Andmete surumine | 3p
 AJAX kasutamine | 3p
-
-## 4. etapp (10.04) 25p
+**Kokku** | 8p |
+ 
+## 4. etapp (10.04)
 
 Tegevus | Punkte | isDone
 --------|------- |------
@@ -67,19 +68,20 @@ XML-põhiste keelte kooskasutu | 3p
 mitmekeelne kasutajaliides | 3p
 Autoriseerimine | 3p
 Autentimine (ID-kaart) | 6p
+**Kokku** | 25p | 
 
 ## 5. etapp (24.04)
 
 Varu.
 
-## 6. etapp (08.05) 18p
+## 6. etapp (08.05)
 
 Tegevus | Punkte | isDone
 --------|------- |------
 Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?) | 6p | 
 Automaattestid | 6p | 
 Jõudlustestid | 6p | 
-
+**Kokku** | 18p | 
     
 ## 7. etapp (22.05)
 
