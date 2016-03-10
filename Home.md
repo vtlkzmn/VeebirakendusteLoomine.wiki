@@ -55,7 +55,7 @@ Andmete surumine | 3p
 AJAX kasutamine | 3p
 Leheosade hilisem laadimine | 1p | 
 Meldimine | 1p
-**Kokku** | 9p |
+**Kokku** | ? |
  
 ## 4. etapp (10.04)
 
@@ -68,7 +68,7 @@ XML-põhiste keelte kooskasutu | 3p
 mitmekeelne kasutajaliides | 3p
 Autoriseerimine | 3p
 Autentimine (ID-kaart) | 6p
-**Kokku** | 25p | 
+**Kokku** | ? | 
 
 ## 5. etapp (24.04)
 
