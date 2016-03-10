@@ -54,13 +54,13 @@ CDN failide test | 1p
 Andmete surumine | 3p
 AJAX kasutamine | 3p
 Leheosade hilisem laadimine | 1p | 
+Meldimine | 1p
 **Kokku** | 9p |
  
 ## 4. etapp (10.04)
 
 Tegevus | Punkte | isDone
 --------|------- |------
-Meldimine | 1p
 Pangalingi kasutamine | 3p
 Autentimine | 3p
 Võrguühenduseta funktsionaalsuse kasutamine |3p
