@@ -38,11 +38,11 @@ Tegevus | Punkte | isDone
 Projektiplaan | 6p | ✔
 Rakenduse ülesseseadmine testkeskkonda | 6p | ✔
 Veebilehel sisu esitamine kaardil | 3p | ✔
-Andmete salvestamine andmebaasi | 1p | ✔
-Andmebaasi andmete esitamine | 1p | ✔
 Javascript-ga lehel muudatuste tegemine | 1p | ✔
 Agregreeritud andmete esitamine | 1p | ✔
 Interaktiivne ehk rakendusesisene abiinfo | 1p | ✔
+Andmete salvestamine andmebaasi | 1p | ? insert lauset pole aga ilmselgelt andmed on olemas
+Andmebaasi andmete esitamine | 1p | ? select lauset ei saanud tööle aga ilmselgelt andmed on ekraanile kuvatud
 **Kokku** | 20p | 20p
 
 ## 3. etapp (27.03) 
