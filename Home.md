@@ -54,7 +54,7 @@ CDN failide test | 1p
 Andmete surumine | 3p
 AJAX kasutamine | 3p
 Leheosade hilisem laadimine | 1p | | [#9](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/9)
-Meldimine | 1p
+Meldimine | 1p | [#16](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/16)
 **Kokku** | ? |
  
 ## 4. etapp (10.04)
