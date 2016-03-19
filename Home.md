@@ -47,13 +47,13 @@ Andmebaasi andmete esitamine | 1p | ? select lauset ei saanud tööle aga ilmsel
 
 ## 3. etapp (27.03) 
 
-Tegevus | Punkte | isDone
---------|------- |------
+Tegevus | Punkte | isDone | issue
+--------|------- |------|-------
 AJAX viiet | 1p | 
 CDN failide test | 1p
 Andmete surumine | 3p
 AJAX kasutamine | 3p
-Leheosade hilisem laadimine | 1p | 
+Leheosade hilisem laadimine | 1p | [#9](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/9)
 Meldimine | 1p
 **Kokku** | ? |
  
