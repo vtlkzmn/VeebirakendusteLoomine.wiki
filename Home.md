@@ -53,6 +53,7 @@ AJAX viiet | 1p |
 CDN failide test | 1p
 Andmete surumine | 3p
 AJAX kasutamine | 3p
+mitmekeelne kasutajaliides | 3p | ✔
 Leheosade hilisem laadimine | 1p | ✔ | [#9](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/9)
 Meldimine | 1p | | [#16](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/16)
 **Kokku** | ? |
@@ -65,7 +66,6 @@ Pangalingi kasutamine | 3p
 Autentimine | 3p
 Võrguühenduseta funktsionaalsuse kasutamine |3p
 XML-põhiste keelte kooskasutu | 3p
-mitmekeelne kasutajaliides | 3p
 Autoriseerimine | 3p
 Autentimine (ID-kaart) | 6p
 **Kokku** | ? | 
