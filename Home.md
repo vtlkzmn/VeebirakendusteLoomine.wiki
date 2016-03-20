@@ -49,13 +49,13 @@ Andmebaasi andmete esitamine | 1p | ? select lauset ei saanud tööle aga ilmsel
 
 Tegevus | Punkte | isDone | issue
 --------|------- |------|-------
-AJAX viiet | 1p | 
-CDN failide test | 1p
-Andmete surumine | 3p
-AJAX kasutamine | 3p
-mitmekeelne kasutajaliides | 3p | ✔
 Leheosade hilisem laadimine | 1p | ✔ | [#9](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/9)
 Meldimine | 1p | | [#16](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/16)
+AJAX viited | 1p | 
+CDN failide test | 1p |
+Andmete surumine | 3p |
+AJAX kasutamine | 3p |
+mitmekeelne kasutajaliides | 3p | ✔
 **Kokku** | ? |
  
 ## 4. etapp (10.04)
