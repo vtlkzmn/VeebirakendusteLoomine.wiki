@@ -41,21 +41,22 @@ Veebilehel sisu esitamine kaardil | 3p | ✔
 Javascript-ga lehel muudatuste tegemine | 1p | ✔
 Agregreeritud andmete esitamine | 1p | ✔
 Interaktiivne ehk rakendusesisene abiinfo | 1p | ✔
-Andmete salvestamine andmebaasi | 1p | ? insert lauset pole aga ilmselgelt andmed on olemas
-Andmebaasi andmete esitamine | 1p | ? select lauset ei saanud tööle aga ilmselgelt andmed on ekraanile kuvatud
-**Kokku** | 20p | 20p
+**Kokku** | 18p | 
 
 ## 3. etapp (27.03) 
 
 Tegevus | Punkte | isDone | issue
 --------|------- |------|-------
 Leheosade hilisem laadimine | 1p | ✔ | [#9](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/9)
-Meldimine | 1p | | [#16](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/16)
 AJAX viited | 1p | 
 CDN failide test | 1p |
 Andmete surumine | 3p |
 AJAX kasutamine | 3p |
 mitmekeelne kasutajaliides | 3p | ✔
+Autoriseerimine | 3p | ✔
+Meldimine | 1p | 
+Andmete salvestamine andmebaasi | 1p | 
+Andmebaasi andmete esitamine | 1p | 
 **Kokku** | ? |
  
 ## 4. etapp (10.04)
@@ -66,7 +67,6 @@ Pangalingi kasutamine | 3p
 Autentimine | 3p
 Võrguühenduseta funktsionaalsuse kasutamine |3p
 XML-põhiste keelte kooskasutu | 3p
-Autoriseerimine | 3p
 Autentimine (ID-kaart) | 6p
 **Kokku** | ? | 
 
