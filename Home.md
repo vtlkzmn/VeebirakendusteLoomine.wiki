@@ -51,9 +51,9 @@ AJAX kasutamine | 3p | | [#15](https://github.com/vtlkzmn/VeebirakendusteLoomine
 AJAX viited | 1p | |[#12](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/12) | Vitaly
 Andmete surumine | 3p | | [#14](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/14) | Harri
 Leheosade hilisem laadimine | 1p | ✔ | [#9](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/9)| Harri
-mitmekeelne kasutajaliides | 3p | ✔ | [#21](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/21) | Mart
-Autoriseerimine | 3p | ✔ | [#22](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/22) | Mart
-Meldimine | 1p | | [#16](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/16) | Mart
+Mitmekeelne kasutajaliides | 3p | ✔ | [#21](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/21) | Mart
+Autoriseerimine (meldinutele kättesaadav sisu) | 3p | ✔ | [#22](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/22) | Mart
+Meldimise järel näidatakse viidatud lehte | 1p | | [#16](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/16) | Mart
 Andmete salvestamine andmebaasi | 1p | |  [#6](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/6) | Mart
 Andmebaasi andmete esitamine | 1p | | [#7](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/7) | Mart
 **Kokku** | ? |
