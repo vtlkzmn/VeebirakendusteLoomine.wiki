@@ -60,8 +60,8 @@ Andmebaasi andmete esitamine | 1p | | [#7](https://github.com/vtlkzmn/Veebiraken
  
 ## 4. etapp (10.04)
 
-Tegevus | Punkte | isDone
---------|------- |------
+Tegevus | Punkte | isDone | issue | Kes tegeleb
+--------|------- |------|-------|----
 Autentimine (ID-kaart) | 6p | |
 Autentimine (sotsiaalvõrgustikud) | 3p | | 
 Pangalingi kasutamine | 3p | | [#17](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/17) | Mart
@@ -76,8 +76,8 @@ Varu.
 
 ## 6. etapp (08.05)
 
-Tegevus | Punkte | isDone
---------|------- |------
+Tegevus | Punkte | isDone | issue | Kes tegeleb
+--------|------- |------|-------|----
 Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?) | 6p | 
 Automaattestid | 6p | 
 Jõudlustestid | 6p | 
