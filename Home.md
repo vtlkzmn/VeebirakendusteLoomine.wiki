@@ -33,14 +33,14 @@ Rakenduse koodirepositooriumi üles seadmine | 1p | ✔
 
 ## 2. etapp (06.03) 
 
-Tegevus | Punkte | isDone
---------|------- |------
-Projektiplaan | 6p | ✔
-Rakenduse ülesseseadmine testkeskkonda | 6p | ✔
-Veebilehel sisu esitamine kaardil | 3p | ✔
-Javascript-ga lehel muudatuste tegemine | 1p | ✔
-Agregreeritud andmete esitamine | 1p | ✔
-Interaktiivne ehk rakendusesisene abiinfo | 1p | ✔
+Tegevus | Punkte | isDone | issue | Kes tegeleb
+--------|------- |------|-------|----
+Projektiplaan | 6p | ✔ | [#4](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/4) | Kõik
+Rakenduse ülesseseadmine testkeskkonda | 6p | ✔ | [#5](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/5) | Mart
+Veebilehel sisu esitamine kaardil | 3p | ✔ | [#1](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/1) | Mart
+Agregreeritud andmete esitamine | 1p | ✔ | [#8](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/8) | Mart 
+Interaktiivne ehk rakendusesisene abiinfo | 1p | ✔ | [#10](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/10) | Mart
+Javascript-ga lehel muudatuste tegemine | 1p | ✔ | [#11](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/11) | Harry
 **Kokku** | 18p | 
 
 ## 3. etapp (27.03) 
