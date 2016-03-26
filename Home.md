@@ -62,12 +62,12 @@ Andmebaasi andmete esitamine | 1p | | [#7](https://github.com/vtlkzmn/Veebiraken
 
 Tegevus | Punkte | isDone
 --------|------- |------
-Autentimine (ID-kaart) | 6p
-Pangalingi kasutamine | 3p
-Autentimine | 3p
-Võrguühenduseta funktsionaalsuse kasutamine |3p
-XML-põhiste keelte kooskasutu | 3p
-CDN failide test | 1p |
+Autentimine (ID-kaart) | 6p | |
+Autentimine (sotsiaalvõrgustikud) | 3p | | 
+Pangalingi kasutamine | 3p | | [#17](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/17) | Mart
+Võrguühenduseta funktsionaalsuse kasutamine | 3p | | 
+XML-põhiste keelte kooskasutu | 3p | |
+CDN failide test | 1p | | | 
 **Kokku** | ? | 
 
 ## 5. etapp (24.04)
