@@ -52,8 +52,8 @@ AJAX viited | 1p |
 CDN failide test | 1p |
 Andmete surumine | 3p |
 AJAX kasutamine | 3p |
-mitmekeelne kasutajaliides | 3p | ✔ | Mart
-Autoriseerimine | 3p | ✔ | Mart
+mitmekeelne kasutajaliides | 3p | ✔ | |Mart
+Autoriseerimine | 3p | ✔ | |Mart
 Meldimine | 1p | 
 Andmete salvestamine andmebaasi | 1p | 
 Andmebaasi andmete esitamine | 1p | 
