@@ -47,11 +47,10 @@ Interaktiivne ehk rakendusesisene abiinfo | 1p | ✔
 
 Tegevus | Punkte | isDone | issue | Kes tegeleb
 --------|------- |------|-------|----
-Leheosade hilisem laadimine | 1p | ✔ | [#9](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/9)| Harri
-AJAX viited | 1p | |[#12](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/12) | 
-CDN failide test | 1p |
+AJAX kasutamine | 3p | | [#15](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/15) | Vitaly
+AJAX viited | 1p | |[#12](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/12) | Vitaly
 Andmete surumine | 3p | | [#14](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/14) | Harri
-AJAX kasutamine | 3p |
+Leheosade hilisem laadimine | 1p | ✔ | [#9](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/9)| Harri
 mitmekeelne kasutajaliides | 3p | ✔ | [#21](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/21) | Mart
 Autoriseerimine | 3p | ✔ | [#22](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/22) | Mart
 Meldimine | 1p | | [#16](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/16) | Mart
@@ -63,11 +62,12 @@ Andmebaasi andmete esitamine | 1p | | [#7](https://github.com/vtlkzmn/Veebiraken
 
 Tegevus | Punkte | isDone
 --------|------- |------
+Autentimine (ID-kaart) | 6p
 Pangalingi kasutamine | 3p
 Autentimine | 3p
 Võrguühenduseta funktsionaalsuse kasutamine |3p
 XML-põhiste keelte kooskasutu | 3p
-Autentimine (ID-kaart) | 6p
+CDN failide test | 1p |
 **Kokku** | ? | 
 
 ## 5. etapp (24.04)
