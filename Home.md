@@ -45,15 +45,15 @@ Interaktiivne ehk rakendusesisene abiinfo | 1p | ✔
 
 ## 3. etapp (27.03) 
 
-Tegevus | Punkte | isDone | issue
---------|------- |------|-------
-Leheosade hilisem laadimine | 1p | ✔ | [#9](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/9)
+Tegevus | Punkte | isDone | issue | Kes tegeleb
+--------|------- |------|-------|----
+Leheosade hilisem laadimine | 1p | ✔ | [#9](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/9)|Harri
 AJAX viited | 1p | 
 CDN failide test | 1p |
 Andmete surumine | 3p |
 AJAX kasutamine | 3p |
-mitmekeelne kasutajaliides | 3p | ✔
-Autoriseerimine | 3p | ✔
+mitmekeelne kasutajaliides | 3p | ✔ | Mart
+Autoriseerimine | 3p | ✔ | Mart
 Meldimine | 1p | 
 Andmete salvestamine andmebaasi | 1p | 
 Andmebaasi andmete esitamine | 1p | 
