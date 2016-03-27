@@ -57,7 +57,7 @@ Autoriseerimine (meldinutele kättesaadav sisu) | 3p | ✔ | [#22](https://githu
 Meldimise järel näidatakse viidatud lehte | 1p | ✔ | [#16](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/16) | Mart
 Andmete salvestamine andmebaasi | 1p | ✔ | [#6](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/6) | Mart
 Andmebaasi andmete esitamine | 1p | ✔ | [#7](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/7) | Mart
-**Kokku** | 20p |
+**Kokku** | 19p |
  
 ## 4. etapp (10.04)
 
@@ -69,7 +69,7 @@ Võrguühenduseta funktsionaalsuse kasutamine | 3p | |
 XML-põhiste keelte kooskasutu | 3p | |
 CDN failide test | 1p | | | 
 AJAX viited | 1p |  |[#12](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/12) | Vitaly
-**Kokku** | 16p | 
+**Kokku** | 17p | 
 
 ## 5. etapp (24.04)
 
