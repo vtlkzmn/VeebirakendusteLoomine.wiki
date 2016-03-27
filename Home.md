@@ -15,9 +15,9 @@ Põhiline kommunikatsioon toimub Skypes. Olulisemate küsimuste korral saame Liv
 Jooksvad ülesanded | Punkte iga kord | 2.etapp | 3.etapp | 4. | 5. |6. |7.
 -------|--------|--------|------------|---------|----------|----------|----------|------
 HTML kehtivus | 2p | 2p |  |  |  |  |  | 
-CSS kehtivus | 2p | 1p |  |  |  |  |  | 
+CSS kehtivus | 2p | **1p** |  |  |  |  |  | 
 Kujunduse, sisu ja loogika eraldatudus | 2p | 2p |  |  |  |  |  | 
-WCAG 2.0 vastavus (boonus?) | 2p | 0.5p |  |  |  |  |  | 
+WCAG 2.0 vastavus (boonus?) | 2p | **0.5p** |  |  |  |  |  | 
 Veebilehitsejate tugi | 1p | 1p |  |  |  |  |  | 
 Aknasuuruste tugi | 1p | 1p |  |  |  |  |  | 
 Heade praktikate järgmine | 3p | 3p |  |  |  |  |  | 
