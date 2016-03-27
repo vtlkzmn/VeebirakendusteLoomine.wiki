@@ -21,7 +21,7 @@ WCAG 2.0 vastavus (boonus?) | 2p | 0.5p |  |  |  |  |  |
 Veebilehitsejate tugi | 1p | 1p |  |  |  |  |  | 
 Aknasuuruste tugi | 1p | 1p |  |  |  |  |  | 
 Heade praktikate järgmine | 3p | 3p |  |  |  |  |  | 
-**Kokku** | 13p (78p) | 10.5p |  |  |  |  | 
+**Kokku** | 12p | 10.5p |  |  |  |  | 
 
 
 ## 1. etapp (14.02) ✔ 
