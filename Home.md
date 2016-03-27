@@ -8,20 +8,20 @@ Kõige muu jaoks PHP, JavaScript, Postgresql, CSS, HTML, Bootstrap, Ajax
 
 Põhiline kommunikatsioon toimub Skypes. Olulisemate küsimuste korral saame Lives kokku. Meeskonna liikmed on kõik võimekad ja töökad, seega jaotame ülesandeid võrdselt.
 
-## Kokku 76 + 72 punkti, vastavalt tehnoloogiate ja jooksvate ülesannete eest
+## Kokku 76 + 78 punkti, vastavalt tehnoloogiate ja jooksvate ülesannete eest
 
 ## Jooksvad ülesanded
 
 Jooksvad ülesanded | Punkte iga kord | 2.etapp | 3.etapp | 4. | 5. |6. |7.
 -------|--------|--------|------------|---------|----------|----------|----------|------
 HTML kehtivus | 2p | 2p |  |  |  |  |  | 
-CSS kehtivus | 1p | 1p |  |  |  |  |  | 
+CSS kehtivus | 2p | 1p |  |  |  |  |  | 
 Kujunduse, sisu ja loogika eraldatudus | 2p | 2p |  |  |  |  |  | 
 WCAG 2.0 vastavus (boonus?) | 2p | 0.5p |  |  |  |  |  | 
 Veebilehitsejate tugi | 1p | 1p |  |  |  |  |  | 
 Aknasuuruste tugi | 1p | 1p |  |  |  |  |  | 
 Heade praktikate järgmine | 3p | 3p |  |  |  |  |  | 
-**Kokku** | 12p | 10.5p |  |  |  |  | 
+**Kokku** | 13p | 10.5p |  |  |  |  | 
 
 
 ## 1. etapp (14.02) ✔ 
