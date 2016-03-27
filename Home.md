@@ -49,7 +49,6 @@ Javascript-ga lehel muudatuste tegemine | 1p | ✔ | [#11](https://github.com/vt
 Tegevus | Punkte | isDone | issue | Kes tegeleb
 --------|------- |------|-------|----
 AJAX kasutamine | 3p | ✔ | [#15](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/15) | Vitaly
-AJAX viited | 1p |  |[#12](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/12) | Vitaly
 Andmete surumine | 3p | ✔ | [#14](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/14) | Harri
 Leheosade hilisem laadimine | 1p | ✔ | [#9](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/9)| Harri
 Mitmekeelne kasutajaliides | 3p | ✔ | [#21](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/21) | Mart
@@ -69,6 +68,7 @@ Autentimine (sotsiaalvõrgustikud) | 3p | |
 Võrguühenduseta funktsionaalsuse kasutamine | 3p | | 
 XML-põhiste keelte kooskasutu | 3p | |
 CDN failide test | 1p | | | 
+AJAX viited | 1p |  |[#12](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/12) | Vitaly
 **Kokku** | 16p | 
 
 ## 5. etapp (24.04)
