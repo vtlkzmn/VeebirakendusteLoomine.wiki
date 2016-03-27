@@ -2,7 +2,7 @@
 
 Põhiraamistiku jaoks Laravel
 
-Kõige muu jaoks PHP, JavaScript, Postgresql, CSS, HTML, Bootstrap
+Kõige muu jaoks PHP, JavaScript, Postgresql, CSS, HTML, Bootstrap, Ajax
 
 ## Meeskonna ja rollide kirjeldus
 
@@ -52,11 +52,12 @@ AJAX viited | 1p | |[#12](https://github.com/vtlkzmn/VeebirakendusteLoomine/issu
 Andmete surumine | 3p | | [#14](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/14) | Harri
 Leheosade hilisem laadimine | 1p | ✔ | [#9](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/9)| Harri
 Mitmekeelne kasutajaliides | 3p | ✔ | [#21](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/21) | Mart
+Pangalingi kasutamine | 3p | ✔ | [#17](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/17) | Mart
 Autoriseerimine (meldinutele kättesaadav sisu) | 3p | ✔ | [#22](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/22) | Mart
 Meldimise järel näidatakse viidatud lehte | 1p | ✔ | [#16](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/16) | Mart
-Andmete salvestamine andmebaasi | 1p | | [#6](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/6) | Mart
-Andmebaasi andmete esitamine | 1p | | [#7](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/7) | Mart
-**Kokku** | ? |
+Andmete salvestamine andmebaasi | 1p | ✔ | [#6](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/6) | Mart
+Andmebaasi andmete esitamine | 1p | ✔ | [#7](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/7) | Mart
+**Kokku** | 20p |
  
 ## 4. etapp (10.04)
 
@@ -64,7 +65,6 @@ Tegevus | Punkte | isDone | issue | Kes tegeleb
 --------|------- |------|-------|----
 Autentimine (ID-kaart) | 6p | |
 Autentimine (sotsiaalvõrgustikud) | 3p | | 
-Pangalingi kasutamine | 3p | | [#17](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/17) | Mart
 Võrguühenduseta funktsionaalsuse kasutamine | 3p | | 
 XML-põhiste keelte kooskasutu | 3p | |
 CDN failide test | 1p | | | 
