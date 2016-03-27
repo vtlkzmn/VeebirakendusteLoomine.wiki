@@ -8,7 +8,7 @@ Kõige muu jaoks PHP, JavaScript, Postgresql, CSS, HTML, Bootstrap, Ajax
 
 Põhiline kommunikatsioon toimub Skypes. Olulisemate küsimuste korral saame Lives kokku. Meeskonna liikmed on kõik võimekad ja töökad, seega jaotame ülesandeid võrdselt.
 
-## Kokku 76 + 78 punkti, vastavalt tehnoloogiate ja jooksvate ülesannete eest
+## Kokku 76 + 72 punkti, vastavalt tehnoloogiate ja jooksvate ülesannete eest
 
 ## Jooksvad ülesanded
 
