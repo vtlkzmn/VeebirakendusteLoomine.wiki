@@ -63,12 +63,12 @@ Andmebaasi andmete esitamine | 1p | ✔ | [#7](https://github.com/vtlkzmn/Veebir
 
 Tegevus | Punkte | isDone | issue | Kes tegeleb
 --------|------- |------|-------|----
-Autentimine (ID-kaart) | 6p | |
-Autentimine (sotsiaalvõrgustikud) | 3p | | 
-Võrguühenduseta funktsionaalsuse kasutamine | 3p | | 
-XML-põhiste keelte kooskasutu | 3p | |
-CDN failide test | 1p | | | 
-AJAX viited | 1p |  |[#12](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/12) | Vitaly
+Autentimine (ID-kaart) | 6p | | [#23](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/23) | Mart?
+Autentimine (sotsiaalvõrgustikud) | 3p | | Vitaly
+Võrguühenduseta funktsionaalsuse kasutamine | 3p | | Harri
+XML-põhiste keelte kooskasutu | 3p | | Harri
+CDN failide test | 1p | | | Harri
+AJAX viited | 1p |  | [#12](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/12) | Vitaly
 **Kokku** | 17p | 
 
 ## 5. etapp (24.04)
