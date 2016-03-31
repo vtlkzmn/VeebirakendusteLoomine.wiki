@@ -32,7 +32,7 @@ Prototüüp | 3p | ✔
 Rakenduse koodirepositooriumi üles seadmine | 1p | ✔
 **Kokku** | 4p | 4p
 
-## 2. etapp (06.03) 
+## 2. etapp (06.03) ✔
 
 Tegevus | Punkte | isDone | issue | Kes tegeleb
 --------|------- |------|-------|----
@@ -44,7 +44,7 @@ Interaktiivne ehk rakendusesisene abiinfo | 1p | ✔ | [#10](https://github.com/
 Javascript-ga lehel muudatuste tegemine | 1p | ✔ | [#11](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/11) | Harri
 **Kokku** | 18p | 
 
-## 3. etapp (27.03) 
+## 3. etapp (27.03) ✔
 
 Tegevus | Punkte | isDone | issue | Kes tegeleb
 --------|------- |------|-------|----
@@ -64,10 +64,10 @@ Andmebaasi andmete esitamine | 1p | ✔ | [#7](https://github.com/vtlkzmn/Veebir
 Tegevus | Punkte | isDone | issue | Kes tegeleb
 --------|------- |------|-------|----
 Autentimine (ID-kaart) | 6p | | [#23](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/23) | Mart?
-Autentimine (sotsiaalvõrgustikud) | 3p | | | Vitaly
-Võrguühenduseta funktsionaalsuse kasutamine | 3p | | | Harri
-XML-põhiste keelte kooskasutu | 3p | | [20](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/20) | Harri
-CDN failide test | 1p | | | Harri
+Autentimine (sotsiaalvõrgustikud) | 3p | | [#18](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/18) | Vitaly
+Võrguühenduseta funktsionaalsuse kasutamine | 3p | | [#19](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/19) | Harri
+XML-põhiste keelte kooskasutu | 3p | | [#20](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/20) | Harri
+CDN failide test | 1p | | [#13](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/13) | Harri
 AJAX viited | 1p |  | [#12](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/12) | Vitaly
 **Kokku** | 17p | 
 
