@@ -64,10 +64,10 @@ Andmebaasi andmete esitamine | 1p | ✔ | [#7](https://github.com/vtlkzmn/Veebir
 Tegevus | Punkte | isDone | issue | Kes tegeleb
 --------|------- |------|-------|----
 Autentimine (ID-kaart) | 6p | | [#23](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/23) | Mart?
-Autentimine (sotsiaalvõrgustikud) | 3p | | [#18](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/18) | Vitaly
 Võrguühenduseta funktsionaalsuse kasutamine | 3p | | [#19](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/19) | Harri
 XML-põhiste keelte kooskasutu | 3p | | [#20](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/20) | Harri
 CDN failide test | 1p | | [#13](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/13) | Harri
+Autentimine (sotsiaalvõrgustikud) | 3p | | [#18](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/18) | Vitaly
 AJAX viited | 1p |  | [#12](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/12) | Vitaly
 **Kokku** | 17p | 
 
