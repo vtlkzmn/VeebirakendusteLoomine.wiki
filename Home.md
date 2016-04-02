@@ -80,7 +80,7 @@ Varu.
 Tegevus | Punkte | isDone | issue | Kes tegeleb
 --------|------- |------|-------|----
 Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?) | 6p | | [#24](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/24) | Vitaly 
-Automaattestid | 6p | | [#25](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/25) | Harry 
+Automaattestid | 6p | | [#25](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/25) | Harri
 Jõudlustestid | 6p | | [#26](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/26) | Mart
 **Kokku** | 18p | 
     
