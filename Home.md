@@ -71,6 +71,8 @@ AJAX viited | 1p |  | [#12](https://github.com/vtlkzmn/VeebirakendusteLoomine/is
 **Kokku** | 17p | 
 
 ## 5. etapp (24.04)
+Tegevus | Punkte | isDone | issue | Kes tegeleb
+--------|------- |------|-------|----
 Autentimine (ID-kaart) | 6p | | [#23](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/23) | Mart?
 
 ## 6. etapp (08.05)
