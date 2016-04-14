@@ -65,15 +65,15 @@ Tegevus | Punkte | isDone | issue | Kes tegeleb
 --------|------- |------|-------|----
 Võrguühenduseta funktsionaalsuse kasutamine | 3p | ✔ | [#19](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/19) | Harri
 XML-põhiste keelte kooskasutus | 3p | ✔ | [#20](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/20) | Harri
-CDN failide test | 1p | | [#13](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/13) | Harri
 Autentimine (sotsiaalvõrgustikud) | 3p | ✔ | [#18](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/18) | Vitaly
-AJAX viited | 1p |  | [#12](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/12) | Vitaly
-**Kokku** | 17p | 
+**Kokku** | 9p | 
 
 ## 5. etapp (24.04)
 Tegevus | Punkte | isDone | issue | Kes tegeleb
 --------|------- |------|-------|----
 Autentimine (ID-kaart) | 6p | | [#23](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/23) | Mart?
+AJAX viited | 1p |  | [#12](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/12) | Vitaly
+CDN failide test | 1p | | [#13](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/13) | Harri
 
 ## 6. etapp (08.05)
 
