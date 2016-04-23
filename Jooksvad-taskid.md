@@ -9,4 +9,5 @@ See annab ainult valepositiivsed vead. Kirjeldatud [siin](http://stackoverflow.c
 
 
 WCAG 2.0 Standart AA: [test] (http://achecker.ca/checker/index.php)
+
 Meil ei ole ühtegi Known, ega Likely probleemi, ning suurem osa ülejäänudest (Potential) on genereeritakse validaatoril automaatselt.
