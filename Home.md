@@ -59,21 +59,21 @@ Andmete salvestamine andmebaasi | 1p | ✔ | [#6](https://github.com/vtlkzmn/Vee
 Andmebaasi andmete esitamine | 1p | ✔ | [#7](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/7) | Mart
 **Kokku** | 19p |
  
-## 4. etapp (10.04)
+## 4. etapp (10.04) ✔
 
 Tegevus | Punkte | isDone | issue | Kes tegeleb
 --------|------- |------|-------|----
 Võrguühenduseta funktsionaalsuse kasutamine | 3p | ✔ | [#19](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/19) | Harri
 XML-põhiste keelte kooskasutus | 3p | ✔ | [#20](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/20) | Harri
 Autentimine (sotsiaalvõrgustikud) | 3p | ✔ | [#18](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/18) | Vitaly
-**Kokku** | 9p | 
+**Kokku** | 9p |
 
 ## 5. etapp (24.04)
 Tegevus | Punkte | isDone | issue | Kes tegeleb
 --------|------- |------|-------|----
 CDN failide test | 1p | ✔ | [#13](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/13) | Vitali
-Jooksvad taskid!! | | ✔ | | Vitali/Harri/Mart
-
+Jooksvad taskid | | ✔ | | Vitali/Harri
+**Kokku** | 1p |
 
 ## 6. etapp (08.05)
 
