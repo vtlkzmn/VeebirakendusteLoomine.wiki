@@ -71,9 +71,8 @@ Autentimine (sotsiaalvõrgustikud) | 3p | ✔ | [#18](https://github.com/vtlkzmn
 ## 5. etapp (24.04)
 Tegevus | Punkte | isDone | issue | Kes tegeleb
 --------|------- |------|-------|----
-AJAX viited | 1p |  | [#12](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/12) | 
-CDN failide test | 1p | | [#13](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/13) | Vitali
-Jooksvad taskid!! |  | | | Vitali/Harri/Mart
+CDN failide test | 1p | ✔ | [#13](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/13) | Vitali
+Jooksvad taskid!! | ✔ | | | Vitali/Harri/Mart
 
 
 ## 6. etapp (08.05)
