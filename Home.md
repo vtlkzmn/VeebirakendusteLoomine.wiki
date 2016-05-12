@@ -68,20 +68,20 @@ XML-põhiste keelte kooskasutus | 3p | ✔ | [#20](https://github.com/vtlkzmn/Ve
 Autentimine (sotsiaalvõrgustikud) | 3p | ✔ | [#18](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/18) | Vitaly
 **Kokku** | 9p |
 
-## 5. etapp (24.04)
+## 5. etapp (24.04) ✔
 Tegevus | Punkte | isDone | issue | Kes tegeleb
 --------|------- |------|-------|----
 CDN failide test | 1p | ✔ | [#13](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/13) | Vitali
 Jooksvad taskid | | ✔ | | Vitali/Harri
 **Kokku** | 1p |
 
-## 6. etapp (08.05)
+## 6. etapp (08.05) ✔
 
 Tegevus | Punkte | isDone | issue | Kes tegeleb
 --------|------- |------|-------|----
-Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?) | 6p | | [#24](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/24) | Vitaly 
-Automaattestid | 6p | | [#25](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/25) | Harri
-Jõudlustestid | 6p | | [#26](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/26) | Mart
+Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?) | 6p | ✔ | [#24](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/24) | Vitaly 
+Automaattestid | 6p | ✔ | [#25](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/25) | Harri
+Jõudlustestid | 6p | ✔ | [#26](https://github.com/vtlkzmn/VeebirakendusteLoomine/issues/26) | Mart
 **Kokku** | 18p | 
     
 ## 7. etapp (22.05)
