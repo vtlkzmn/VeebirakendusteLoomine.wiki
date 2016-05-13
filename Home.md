@@ -16,7 +16,7 @@ Põhiline kommunikatsioon toimub Skypes. Olulisemate küsimuste korral saame kok
 
 ## Jooksvad ülesanded
 
-Jooksvad ülesanded | Punkte iga kord | 2.etapp | 3.etapp | 4. | 5. |6. |7.
+Jooksvad ülesanded | Punkte iga kord | 2. | 3. | 4. | 5. |6. |7.
 -------|--------|--------|------------|---------|----------|----------|----------|------
 HTML kehtivus | 2p | 2 | ? | 2 | 2 | 2 |  | 
 CSS kehtivus | 2p | 1 | 0 | 0 | 0 | 0 |  | 
