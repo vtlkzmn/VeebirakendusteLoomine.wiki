@@ -1,8 +1,12 @@
 ## Tehnoloogiad ja kodeerimiskeeled
 
-Põhiraamistiku jaoks Laravel
+Põhiraamistikuna kasutame Laraveli.
 
-Kõige muu jaoks PHP, JavaScript, Postgresql, CSS, HTML, Bootstrap, Ajax
+Jõudlustestide jaoks LoadImpact.
+Automaattestide jaoks NightWatch.
+Andmebaasihalduseks Postgresql. 
+Kõik muu kirjutatud järgmistes keeltes: PHP, JavaScript, CSS, HTML, Bootstrap, Ajax.
+
 
 ## Meeskonna ja rollide kirjeldus
 
