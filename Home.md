@@ -10,21 +10,21 @@ Kõik muu kirjutatud järgmistes keeltes: PHP, JavaScript, CSS, HTML, Bootstrap,
 
 ## Meeskonna ja rollide kirjeldus
 
-Põhiline kommunikatsioon toimub Skypes. Olulisemate küsimuste korral saame Lives kokku. Meeskonna liikmed on kõik võimekad ja töökad, seega jaotame ülesandeid võrdselt.
+Põhiline kommunikatsioon toimub Skypes. Olulisemate küsimuste korral saame kokku. Meeskonna liikmed on kõik võimekad ja töökad, seega jaotame ülesandeid võrdselt.
 
-## Kokku 76 + 78 punkti, vastavalt tehnoloogiate ja jooksvate ülesannete eest
+## Kokku plaanime saada 76 + 78 punkti, vastavalt tehnoloogiate ja jooksvate ülesannete eest
 
 ## Jooksvad ülesanded
 
 Jooksvad ülesanded | Punkte iga kord | 2.etapp | 3.etapp | 4. | 5. |6. |7.
 -------|--------|--------|------------|---------|----------|----------|----------|------
-HTML kehtivus | 2p | 2p |  |  |  |  |  | 
-CSS kehtivus | 2p | **1p** |  |  |  |  |  | 
-Kujunduse, sisu ja loogika eraldatudus | 2p | 2p |  |  |  |  |  | 
+HTML kehtivus | 2p | 2 | ? | 2 | 2 | 2 |  | 
+CSS kehtivus | 2p | 1 | 0 | 0 | 0 | 0 |  | 
+Kujunduse, sisu ja loogika eraldatus | 2p | 2 | 2 | 2 | 2 | 2 |  | 
 WCAG 2.0 vastavus (boonus?) | 2p | **0.5p** |  |  |  |  |  | 
-Veebilehitsejate tugi | 1p | 1p |  |  |  |  |  | 
-Aknasuuruste tugi | 1p | 1p |  |  |  |  |  | 
-Heade praktikate järgmine | 3p | 3p |  |  |  |  |  | 
+Veebilehitsejate tugi | 1p | 1 | 1 | 1 | 1 | 1 |  | 
+Aknasuuruste tugi | 1p | 1 | 1 | 1 | 1 | 1 |  | 
+Heade praktikate järgmine | 3p | 3 | ? | ? | ? | 3 |  | 
 **Kokku** | 13p | 10.5p |  |  |  |  | 
 
 
