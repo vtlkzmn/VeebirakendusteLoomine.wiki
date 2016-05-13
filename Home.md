@@ -3,8 +3,11 @@
 Põhiraamistikuna kasutame Laraveli.
 
 Jõudlustestide jaoks LoadImpact.
+
 Automaattestide jaoks NightWatch.
+
 Andmebaasihalduseks Postgresql. 
+
 Kõik muu kirjutatud järgmistes keeltes: PHP, JavaScript, CSS, HTML, Bootstrap, Ajax.
 
 
