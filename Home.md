@@ -21,7 +21,7 @@ Jooksvad ülesanded | Punkte iga kord | 2.etapp | 3.etapp | 4. | 5. |6. |7.
 HTML kehtivus | 2p | 2 | ? | 2 | 2 | 2 |  | 
 CSS kehtivus | 2p | 1 | 0 | 0 | 0 | 0 |  | 
 Kujunduse, sisu ja loogika eraldatus | 2p | 2 | 2 | 2 | 2 | 2 |  | 
-WCAG 2.0 vastavus (boonus?) | 2p | **0.5p** |  |  |  |  |  | 
+WCAG 2.0 vastavus | 2p | 0.5 | 0.5 | 0 |  |  |  | 
 Veebilehitsejate tugi | 1p | 1 | 1 | 1 | 1 | 1 |  | 
 Aknasuuruste tugi | 1p | 1 | 1 | 1 | 1 | 1 |  | 
 Heade praktikate järgmine | 3p | 3 | ? | ? | ? | 3 |  | 
